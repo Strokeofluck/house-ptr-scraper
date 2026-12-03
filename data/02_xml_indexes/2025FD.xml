@@ -14646,6 +14646,17 @@
     <Last>Jefferson</Last>
     <First>Cyril</First>
     <Suffix />
+    <FilingType>C</FilingType>
+    <StateDst>NC06</StateDst>
+    <Year>2025</Year>
+    <FilingDate>11/11/2026</FilingDate>
+    <DocID>10072204</DocID>
+  </Member>
+  <Member>
+    <Prefix />
+    <Last>Jefferson</Last>
+    <First>Cyril</First>
+    <Suffix />
     <FilingType>X</FilingType>
     <StateDst>NC06</StateDst>
     <Year>2025</Year>
@@ -15487,6 +15498,17 @@
     <Year>2025</Year>
     <FilingDate>4/6/2026</FilingDate>
     <DocID>30026855</DocID>
+  </Member>
+  <Member>
+    <Prefix>Hon.</Prefix>
+    <Last>Keating</Last>
+    <First>William R.</First>
+    <Suffix />
+    <FilingType>A</FilingType>
+    <StateDst>MA09</StateDst>
+    <Year>2025</Year>
+    <FilingDate>12/1/2026</FilingDate>
+    <DocID>10082731</DocID>
   </Member>
   <Member>
     <Prefix>Hon.</Prefix>
@@ -26966,6 +26988,17 @@
     <Last>Self</Last>
     <First>Keith Alan</First>
     <Suffix />
+    <FilingType>A</FilingType>
+    <StateDst>TX03</StateDst>
+    <Year>2025</Year>
+    <FilingDate>11/5/2026</FilingDate>
+    <DocID>9116401</DocID>
+  </Member>
+  <Member>
+    <Prefix>Hon.</Prefix>
+    <Last>Self</Last>
+    <First>Keith Alan</First>
+    <Suffix />
     <FilingType>O</FilingType>
     <StateDst>TX03</StateDst>
     <Year>2025</Year>
@@ -28258,6 +28291,17 @@
     <Year>2025</Year>
     <FilingDate>4/1/2026</FilingDate>
     <DocID>9115727</DocID>
+  </Member>
+  <Member>
+    <Prefix>Hon.</Prefix>
+    <Last>Stauber</Last>
+    <First>Peter Allen</First>
+    <Suffix />
+    <FilingType>A</FilingType>
+    <StateDst>MN08</StateDst>
+    <Year>2025</Year>
+    <FilingDate>11/5/2026</FilingDate>
+    <DocID>10083162</DocID>
   </Member>
   <Member>
     <Prefix>Hon.</Prefix>
