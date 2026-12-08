@@ -13092,6 +13092,17 @@
   </Member>
   <Member>
     <Prefix />
+    <Last>Haynes</Last>
+    <First>Frederick</First>
+    <Suffix>III</Suffix>
+    <FilingType>C</FilingType>
+    <StateDst>TX30</StateDst>
+    <Year>2025</Year>
+    <FilingDate>12/7/2026</FilingDate>
+    <DocID>10084298</DocID>
+  </Member>
+  <Member>
+    <Prefix />
     <Last>Headrick</Last>
     <First>Nathan</First>
     <Suffix />
@@ -14167,6 +14178,17 @@
     <Year>2025</Year>
     <FilingDate>3/6/2025</FilingDate>
     <DocID>10063475</DocID>
+  </Member>
+  <Member>
+    <Prefix />
+    <Last>Irizarry</Last>
+    <First>Christopher</First>
+    <Suffix />
+    <FilingType>C</FilingType>
+    <StateDst>FL12</StateDst>
+    <Year>2025</Year>
+    <FilingDate>12/4/2026</FilingDate>
+    <DocID>10071581</DocID>
   </Member>
   <Member>
     <Prefix />
