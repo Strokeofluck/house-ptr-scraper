@@ -57,23 +57,23 @@
     },
     {
       "Year": 2026,
-      "House PTRs": 497,
-      "PDFs in Drive": 497,
-      "Matched": 497,
+      "House PTRs": 509,
+      "PDFs in Drive": 509,
+      "Matched": 509,
       "Missing": 0,
       "Extra": 0,
       "Parser flagged": 58,
-      "Not yet parsed": 2,
+      "Not yet parsed": 12,
       "Complete": true
     }
   ],
   "totals": {
-    "house_ptrs": 3227,
-    "pdfs_in_drive": 3227,
+    "house_ptrs": 3239,
+    "pdfs_in_drive": 3239,
     "missing": 0,
     "extra": 0,
     "parser_flagged": 487,
-    "not_yet_parsed": 2,
+    "not_yet_parsed": 12,
     "all_years_complete": true
   }
 }
