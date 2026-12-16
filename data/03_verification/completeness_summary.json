@@ -57,9 +57,9 @@
     },
     {
       "Year": 2026,
-      "House PTRs": 516,
-      "PDFs in Drive": 516,
-      "Matched": 516,
+      "House PTRs": 519,
+      "PDFs in Drive": 519,
+      "Matched": 519,
       "Missing": 0,
       "Extra": 0,
       "Parser flagged": 68,
@@ -68,8 +68,8 @@
     }
   ],
   "totals": {
-    "house_ptrs": 3246,
-    "pdfs_in_drive": 3246,
+    "house_ptrs": 3249,
+    "pdfs_in_drive": 3249,
     "missing": 0,
     "extra": 0,
     "parser_flagged": 497,

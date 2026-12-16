@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-16T07:05:43+00:00",
-  "transactions": 27930,
-  "public_table_rows": 27930,
+  "updated_at": "2026-12-16T22:16:26+00:00",
+  "transactions": 28022,
+  "public_table_rows": 28022,
   "public_table_columns": 21,
-  "source_pdfs_accounted_for": 3246,
+  "source_pdfs_accounted_for": 3249,
   "fallback_pdfs": 497,
   "full_csv_filename": "house_ptr_transactions_latest.csv",
   "web_csv_filename": "house_ptr_transactions_web.csv"
